@@ -1,7 +1,8 @@
 # Sizzles
 
 ![Author](https://codingmodassir.000webhostapp.com/badges/author/Author-coding-modassir.svg)
-![Version](./module/Clazzer-v1.0.svg)
+![Version](module/Clazzer-v1.0.svg)
+![Release](http://codingmodassir.000webhostapp.com/badges/releases/releases-1.svg)
 
 [Project Home Page](https://github.com/jqeurys/clazzer/wiki) | [Source Repositry](https://github.com/jqeurys/clazzer/) | [Coding Modassir](https://codingmodassiry.com/) | [jQeury](https://jqeury.com/)
 
